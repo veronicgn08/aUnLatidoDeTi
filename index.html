@@ -3,7 +3,6 @@
 <head>
 <meta charset="utf-8">
 <title>A un latido de ti · Prototipo</title>
-<meta name="claude:search" content="Prototipo de página web de A un latido de ti, una empresa ficticia de un proyecto de clase que ofrece tres servicios a personas mayores de pueblos de Soria: formación digital, sensores para el hogar y videollamadas con la familia. Incluye calculadora de precios, preguntas frecuentes y formulario de contacto de ejemplo. Estilo cálido en tonos rosa y morado.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
@@ -33,15 +32,15 @@
 <div class="grid">
 <article class="card"><span class="tag">Formación presencial</span><h3>Mayores Digitales</h3>
 <p>Aprende a usar el móvil y a hacer gestiones del día a día sin depender de nadie.</p>
-<ul><li>Talleres en grupo pequeño o sesiones individuales</li><li>Materiales con letra grande</li><li>Cómo reconocer un fraude</li><li>Sesiones de refuerzo y guías de consulta</li></ul>
-<div class="price">34 €<small> / mes</small></div></article>
+<ul><li>Talleres en grupo pequeño o sesiones individuales.</li><li>Materiales con letra grande.</li><li>Cómo reconocer un fraude.</li><li>Sesiones de refuerzo y guías de consulta.</li></ul>
+<div class="price">20 €<small> / mes</small> <br> 120€ <small>grupales (contactar para más información)</small></div></article>
 <article class="card"><span class="tag">Seguridad en casa</span><h3>Hogar Conectado</h3>
 <p>Sensores sencillos que avisan a tus contactos si algo no va bien en casa.</p>
-<ul><li>Visita, instalación y formación de uso</li><li>Avisos solo a las personas que tú autorices</li><li>Revisiones y asistencia técnica</li><li>Kit Básico: hub, sensores de movimiento y de puerta, y pulsador</li><li>Kit Completo: más sensores y, si nadie responde, aviso al 112 y visita de una auxiliar</li></ul>
-<div class="price">Desde 149,90 €<small> kit básico</small></div><p class="kitnote">Kit Completo: 249,90 €, con informes de seguimiento para la familia.</p></article>
+<ul><li>Visita, instalación y formación de uso.</li><li>Avisos solo a las personas que tú autorices.</li><li>Revisiones y asistencia técnica.</li><li>Kit Básico: hub, sensores de movimiento y de puerta, y pulsador.</li><li>Kit Completo: más sensores y, si nadie responde, aviso al 112 y visita de una auxiliar.</li></ul>
+<div class="price">Mensualidad con kit incluido: 35€ <small> (kit básico)</small></div><p class="kitnote">Kit Completo: 50 €, con informes de seguimiento para la familia.</p></article>
 <article class="card"><span class="tag">Compañía y familia</span><h3>Casa Viva</h3>
 <p>Videollamadas fáciles para hablar con los tuyos sin complicaciones.</p>
-<ul><li>Agenda de contactos preparada por nosotros</li><li>Formación también para tus familiares</li><li>Tú decides con quién compartes información</li><li>Soporte y seguimiento</li></ul>
+<ul><li>Agenda de contactos preparada por nosotros.</li><li>Formación también para tus familiares.</li><li>Tú decides con quién compartes información.</li><li>Soporte y seguimiento.</li></ul>
 <div class="price">39,90 €<small> / mes</small></div></article>
 </div></div></section>
 
@@ -59,11 +58,11 @@
 <p>Marca los servicios que te interesan. Son precios orientativos de este prototipo.</p>
 <div class="calc">
 <div>
-<label class="opt"><input type="checkbox" data-m="34" data-o="0"><span><strong>Mayores Digitales</strong><br>34 € al mes</span></label>
-<label class="opt" style="display:block"><strong>Hogar Conectado</strong><br>Elige tu kit, con instalación y formación incluidas<select id="kit" style="margin-top:8px"><option value="0">Sin kit</option><option value="149.9">Kit Básico · 149,90 €</option><option value="249.9">Kit Completo · 249,90 €</option></select></label>
-<label class="opt"><input type="checkbox" data-m="39.9" data-o="0"><span><strong>Casa Viva</strong><br>39,90 € al mes</span></label>
+<label class="opt"><input type="checkbox" data-m="20"><span><strong>Mayores Digitales</strong><br>20 € al mes</span></label>
+<label class="opt" style="display:block"><strong>Hogar Conectado</strong><br>Elige tu kit, con instalación y formación incluidas en la mensualidad<select id="kit" style="margin-top:8px"><option value="0">No lo necesito</option><option value="35">Kit Básico · 35 € al mes</option><option value="50">Kit Completo · 50 € al mes</option></select></label>
+<label class="opt"><input type="checkbox" data-m="39.9"><span><strong>Casa Viva</strong><br>39,90 € al mes</span></label>
 </div>
-<div class="total" aria-live="polite"><p style="margin:0">Cuota mensual</p><div class="n" id="tm">0,00 €</div><p style="margin:12px 0 0">Pago único inicial</p><div class="n" id="to">0,00 €</div><p id="cuotas" style="margin:12px 0 0;font-size:.9rem"></p></div>
+<div class="total" aria-live="polite"><p style="margin:0">Cuota mensual</p><div class="n" id="tm">0,00 €</div></div>
 </div></div></section>
 
 <section class="band" id="preguntas"><div class="wrap">
