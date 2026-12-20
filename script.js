@@ -3,9 +3,10 @@ document.querySelectorAll("[data-brand]").forEach(e=>e.textContent=BRAND);
 document.title=BRAND+" · Prototipo";
 const root=document.documentElement,eur=v=>v.toLocaleString("es-ES",{minimumFractionDigits:2,maximumFractionDigits:2})+" €";
 function calc(){
-  let m=+document.getElementById("kit").value;
-  document.querySelectorAll(".opt input:checked").forEach(c=>{m+=+c.dataset.m});
+  let m=+document.getElementById("kit").value,s=0;
+  document.querySelectorAll(".opt input:checked").forEach(c=>{m+=+c.dataset.m||0;s+=+c.dataset.s||0});
   document.getElementById("tm").textContent=eur(m);
+  document.getElementById("ts").textContent=eur(s);
 }
 document.querySelectorAll(".opt input,#kit").forEach(c=>c.addEventListener("change",calc));
 calc();
